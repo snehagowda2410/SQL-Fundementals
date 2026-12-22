@@ -1,0 +1,13 @@
+Customer_Name,Age,City,Salary,Department
+ Rahul ,22.0,Bengaluru,25000.0,IT
+Sneha,,bengaluru,30000.0,HR
+Priya,25.0,Mysuru,,Finance
+Rahul,22.0,Bengaluru,25000.0,IT
+Amit,28.0,Hubballi,35000.0,HR
+Kiran ,150.0,MYSURU,40000.0,Finance
+ Sneha,24.0, Bengaluru ,32000.0,IT
+Arjun,,Mangaluru,28000.0,hr
+Priya,25.0,Mysuru,30000.0,Finance
+Meena,30.0,,27000.0,IT
+Amit,28.0,Hubballi,35000.0,HR
+Kiran,26.0,Mysuru,1000000.0,Finance
