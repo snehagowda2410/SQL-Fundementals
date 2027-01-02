@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Quality Validation Report</title>
+<style>
+body {
+    font-family: Arial;
+    margin: 35px;
+    background: #f4f6f8;
+}
+h1 { color: #243b53; }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+th { background: #243b53; color: white; }
+</style>
+</head>
+<body>
+
+<h1>Data Quality Validation Report</h1>
+<p>Project: Week 2 Day 6 - Data Governance</p>
+<p>Tool: Great Expectations 1.25.0</p>
+<p>Dataset: original_dataset.csv</p>
+
+<h2>Validation Results</h2>
+
+<table>
+<tr>
+<th>Dataset</th>
+<th>Check</th>
+<th>Expectation</th>
+<th>Status</th>
+</tr>
+
+    <tr>
+        <td>Original dataset</td>
+        <td>1</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>PASS</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>2</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>3</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>4</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>5</td>
+        <td>expect_column_values_to_be_between</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>6</td>
+        <td>expect_column_values_to_be_between</td>
+        <td>PASS</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>7</td>
+        <td>expect_column_values_to_be_in_set</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Original dataset</td>
+        <td>8</td>
+        <td>expect_column_values_to_be_unique</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>1</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>PASS</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>2</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>3</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>4</td>
+        <td>expect_column_values_to_not_be_null</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>5</td>
+        <td>expect_column_values_to_be_between</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>6</td>
+        <td>expect_column_values_to_be_between</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>7</td>
+        <td>expect_column_values_to_be_in_set</td>
+        <td>FAIL</td>
+    </tr>
+    
+    <tr>
+        <td>Injected error dataset</td>
+        <td>8</td>
+        <td>expect_column_values_to_be_unique</td>
+        <td>FAIL</td>
+    </tr>
+    
+</table>
+
+<h2>Intentional Errors</h2>
+<ul>
+<li>Invalid age value: 150</li>
+<li>Negative salary value: -500</li>
+<li>Invalid department: Unknown</li>
+</ul>
+
+<p>All three injected error types were detected.</p>
+
+</body>
+</html>

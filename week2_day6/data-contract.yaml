@@ -1,0 +1,64 @@
+dataContractSpecification: 0.9.3
+
+id: customer-data-v1
+
+info:
+  title: Customer Data Contract
+  description: Data quality agreement for customer dataset
+  owner: Student Data Team
+  producer: Student Data Team
+  consumer: BI Dashboard Team
+  sla: "99.5% freshness within 2 hours"
+
+models:
+  customers:
+    description: Customer information dataset
+    fields:
+      Customer_Name:
+        type: string
+        required: true
+        classification: PII
+
+      Age:
+        type: number
+        required: true
+        minimum: 18
+        maximum: 100
+        classification: confidential
+
+      City:
+        type: string
+        required: true
+        classification: personal_data
+
+      Salary:
+        type: number
+        required: true
+        minimum: 1
+        classification: confidential
+
+      Department:
+        type: string
+        required: true
+        allowed_values:
+          - IT
+          - HR
+          - Finance
+          - Sales
+        classification: internal
+
+quality_rules:
+  completeness: Required fields must not be null
+  accuracy: Age must be between 18 and 100
+  consistency: City and department names must use standard formats
+  uniqueness: Duplicate customer records must be identified
+  validity: Values must follow defined rules
+  timeliness: Data must arrive within 2 hours
+
+privacy:
+  pii_columns:
+    - Customer_Name
+  protection:
+    - Mask customer names in reports
+    - Restrict access to confidential fields
+    - Use tokenisation for customer identifiers

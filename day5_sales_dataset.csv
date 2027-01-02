@@ -1,0 +1,13 @@
+Customer_Name,Product,Category,Quantity,Total_Sales,City,Payment_Method
+Rahul,Laptop,Electronics,1,55000,Bengaluru,UPI
+Priya,Mobile,Electronics,2,30000,Mysuru,Cash
+Amit,Chair,Furniture,3,7500,Mangaluru,Card
+,Table,Furniture,1,12000,,UPI
+Sneha,Headphones,Electronics,2,4000,Bengaluru,
+Kiran,Keyboard,Electronics,4,3200,Mysuru,Cash
+Anjali,Monitor,Electronics,1,18000,Bengaluru,Card
+Ravi,Mouse,Electronics,5,1500,Hubballi,UPI
+Meena,Printer,Electronics,2,9000,Mangaluru,Cash
+Arjun,Laptop,Electronics,1,60000,Bengaluru,Card
+Divya,Mobile,Electronics,2,28000,Mysuru,UPI
+Manoj,Desk,Furniture,1,15000,Hubballi,Cash
